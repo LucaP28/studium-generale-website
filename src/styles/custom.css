@@ -1,0 +1,118 @@
+/* =========================================================
+   Meeres- & Geisternetz-Theme für Astro Starlight
+   ========================================================= */
+
+/* 1. Farbpalette (Dark Mode – Standard) */
+:root {
+  --sl-color-accent-low: #0c2d48;
+  --sl-color-accent: #1496bb;
+  --sl-color-accent-high: #7ce0f9;
+
+  --sl-color-white: #f0f7fa;
+  --sl-color-gray-1: #dcebf2;
+  --sl-color-gray-2: #b4ccd9;
+  --sl-color-gray-3: #7c99ab;
+  --sl-color-gray-4: #466173;
+  --sl-color-gray-5: #233746;
+  --sl-color-gray-6: #13222e;
+  --sl-color-black: #0a141d;
+
+  --sl-hue-accent: 194;
+}
+
+/* 2. Farbpalette (Light Mode – falls jemand umschaltet) */
+:root[data-theme='light'] {
+  --sl-color-accent-low: #cbeefa;
+  --sl-color-accent: #0b7291;
+  --sl-color-accent-high: #063d4f;
+  --sl-color-bg: #f6fafc;
+}
+
+/* 3. Subtiler Tiefsee-Verlauf & Fischernetz-Muster auf der Startseite */
+[data-has-hero] .page {
+  background:
+    radial-gradient(circle at 80% 15%, rgba(20, 150, 187, 0.22), transparent 45%),
+    radial-gradient(circle at 15% 75%, rgba(12, 45, 72, 0.45), transparent 50%),
+    repeating-linear-gradient(
+      45deg,
+      rgba(124, 224, 249, 0.03) 0px,
+      rgba(124, 224, 249, 0.03) 1px,
+      transparent 1px,
+      transparent 28px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(124, 224, 249, 0.03) 0px,
+      rgba(124, 224, 249, 0.03) 1px,
+      transparent 1px,
+      transparent 28px
+    );
+}
+
+/* 4. Moderner Hero-Titel & Glow-Effekt für den Start-Button */
+.hero h1 {
+  background: linear-gradient(120deg, #ffffff 30%, #7ce0f9 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero .action.primary {
+  box-shadow: 0 4px 20px rgba(20, 150, 187, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hero .action.primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 26px rgba(124, 224, 249, 0.55);
+}
+
+/* 5. Schöne Karten (Cards) & Weiter/Zurück-Buttons mit Hover-Animation */
+.card,
+.pagination-links a {
+  border-radius: 12px;
+  border: 1px solid rgba(124, 224, 249, 0.15);
+  background: rgba(19, 34, 46, 0.65);
+  backdrop-filter: blur(8px);
+  transition: border-color 0.2s ease, transform 0.2s ease, background 0.2s ease;
+}
+
+.card:hover,
+.pagination-links a:hover {
+  border-color: var(--sl-color-accent-high);
+  transform: translateY(-2px);
+  background: rgba(25, 46, 62, 0.85);
+}
+
+/* 6. Etwas mehr Platz für Tabellen & Diagramme auf dem Beamer */
+:root {
+  --sl-content-width: 55rem;
+}
+
+
+
+/* Icons im Fließtext und in Listen auf einer Zeile halten */
+.sl-markdown-content svg {
+  display: inline-block;
+  vertical-align: -0.2em;
+  margin-right: 0.35rem;
+}
+
+/* 7. Saubere Tabellen über die volle Breite & abgerundete Bilder */
+.sl-markdown-content table {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(124, 224, 249, 0.18);
+}
+
+.sl-markdown-content th {
+  background-color: rgba(20, 150, 187, 0.2);
+}
+
+.sl-markdown-content img {
+  border-radius: 12px;
+  border: 1px solid rgba(124, 224, 249, 0.2);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
