@@ -22,7 +22,7 @@
 
 /* 2. Farbpalette (Light Mode – falls jemand umschaltet) */
 :root[data-theme='light'] {
-  --sl-color-accent-low: #cbeefa;
+  --sl-color-accent-low: #658ab1;
   --sl-color-accent: #09637e;
   --sl-color-accent-high: #063d4f;
   --sl-color-bg: #f6fafc;
