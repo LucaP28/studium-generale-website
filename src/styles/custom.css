@@ -22,7 +22,7 @@
 
 /* 2. Farbpalette (Light Mode – falls jemand umschaltet) */
 :root[data-theme='light'] {
-  --sl-color-accent-low: #658ab1;
+  --sl-color-accent-low: #cbeefa;
   --sl-color-accent: #09637e;
   --sl-color-accent-high: #063d4f;
   --sl-color-bg: #f6fafc;
@@ -66,6 +66,12 @@
   box-shadow: 0 6px 26px rgba(124, 224, 249, 0.55);
 }
 
+/*für den light mode+/
+:root[data-theme='light'] .hero h1 {
+  background: linear-gradient(135deg, #0a141d, var(--sl-color-accent));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
 /* 5. Schöne Karten (Cards) & Weiter/Zurück-Buttons mit Hover-Animation */
 .card,
 .pagination-links a {
