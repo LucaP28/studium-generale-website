@@ -66,11 +66,15 @@
   box-shadow: 0 6px 26px rgba(124, 224, 249, 0.55);
 }
 
-/*für den light mode+/
+/*für den light mode*/
 :root[data-theme='light'] .hero h1 {
   background: linear-gradient(135deg, #0a141d, var(--sl-color-accent));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+}
+
+:root[data-theme='light'] .hero .tagline {
+  color: #334e5e;
 }
 /* 5. Schöne Karten (Cards) & Weiter/Zurück-Buttons mit Hover-Animation */
 .card,
