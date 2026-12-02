@@ -11,8 +11,8 @@
   --sl-color-white: #f0f7fa;
   --sl-color-gray-1: #dcebf2;
   --sl-color-gray-2: #b4ccd9;
-  --sl-color-gray-3: #7c99ab;
-  --sl-color-gray-4: #466173;
+  --sl-color-gray-3: #8aa8ba;
+  --sl-color-gray-4: #5a788c;
   --sl-color-gray-5: #233746;
   --sl-color-gray-6: #13222e;
   --sl-color-black: #0a141d;
@@ -23,7 +23,7 @@
 /* 2. Farbpalette (Light Mode – falls jemand umschaltet) */
 :root[data-theme='light'] {
   --sl-color-accent-low: #cbeefa;
-  --sl-color-accent: #0b7291;
+  --sl-color-accent: #09637e;
   --sl-color-accent-high: #063d4f;
   --sl-color-bg: #f6fafc;
 }
