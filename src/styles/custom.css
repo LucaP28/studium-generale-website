@@ -27,8 +27,11 @@
   --sl-color-accent-high: #063d4f;
   --sl-color-bg: #f6fafc;
 
-  --sl-color-gray-2: #1e3543; /*seitenleise im ligh modus*/
+  --sl-color-white: #0a141d;
+  --sl-color-gray-1: #13222e;
+  --sl-color-gray-2: #1e3543;
   --sl-color-gray-3: #3b5869;
+  --sl-color-gray-4: #5a788c;
 }
 
 /* 3. Subtiler Tiefsee-Verlauf & Fischernetz-Muster auf der Startseite */
